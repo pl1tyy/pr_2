@@ -1,0 +1,6 @@
+numpy==2.2.6
+onnxruntime==1.20.1
+pypdf==5.9.0
+python-docx==1.1.2
+snowballstemmer==3.0.1
+tokenizers==0.21.4
